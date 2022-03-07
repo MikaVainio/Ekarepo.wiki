@@ -8,7 +8,7 @@ Koneeseen asennetut ohjelmat ilmenevät seuraavasta taulukosta:
 |---|---|---|
 Draw.io desktop | 16.5.1 | `C:\Program Files\draw.io`
 ShareX | 13.7.0 | `C:\Program Files\ShareX`
-WireShark | 3.6.2 `C:\Program Files\Wireshark`
+WireShark | 3.6.2 | `C:\Program Files\Wireshark`
 Github Desktop | 2.9.11 | `C:\Users\MikaV\AppData\Local\GitHubDesktop`
 
 
