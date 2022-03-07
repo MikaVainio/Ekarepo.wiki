@@ -17,6 +17,6 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 
 ![Officen asennusvalinnat](https://github.com/MikaVainio/Ekarepo/blob/main/docs/pictures/OfficeValinnat.png)
 
-1) Asennettavat osat valintana "Suorita kaikki paikallisena" 2) Valintojen jälkeen painetaan Asenna-painiketta.
+Asennettavat osat valintana "Suorita kaikki paikallisena" (1) Valintojen jälkeen painetaan Asenna-painiketta (2).
 
 
