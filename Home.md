@@ -19,4 +19,10 @@ Koneeseen asennettiin seuraavat Office-ohjelmat.
 
 Asennettavissa osissa on valintana "Suorita kaikki paikallisena" (1). Valintojen jälkeen painetaan `Asenna`-painiketta (2).
 
+### Github Desktop
+Sovelluksella hallitaan paikallisia ja etärepositorion versiopäivityksiä. Sovelluksen käyttöliittymä näyttää seuraavalta:
+
+![Github desktop ohjelman käyttöliittymä](https://github.com/MikaVainio/Ekarepo/blob/main/docs/pictures/Githubdektop.png)
+
+Luettelo muuttuneista tiedostoista (1), painike, jolla muuttuneet tiedostot siirretään versionhallintaan (2), repositorin avaaminen resurssien hallinnassa (3), etärepositorion avaaminen (4), etäreposirorion päivitys (5) ja (6). Valikkoriviltä (7) voi avata muita repositorioita ja tehdä tyypillisimpiä muokkauksia.
 
