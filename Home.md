@@ -34,3 +34,7 @@ Tarvittavat hakusanat:
 * Remote -> AD-työkalut
 * DNS 
 * DHCP
+
+![image](https://user-images.githubusercontent.com/24242044/160388655-72b0c5b4-e3b8-4ed0-9d78-34975f8b640b.png)
+
+
