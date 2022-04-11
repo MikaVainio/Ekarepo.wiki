@@ -64,4 +64,4 @@ Työasemat saavat asetuksensa seuraavan varaustaulukon (Reservations) mukaisesti
 
 | IP adress | Host |
 |---|---|
-[192.168.192.128] | ws1maanantai.maanantai.intra
+192.168.192.128 | ws1maanantai.maanantai.intra
